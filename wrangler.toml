@@ -1,0 +1,5 @@
+name = "echomelon-checkin"
+main = "worker.js"
+compatibility_date = "2023-10-18"
+
+# Secrets should be configured via `wrangler secret put <NAME>` or the Cloudflare dashboard.
