@@ -1,0 +1,17 @@
+name = "echomelon-checkin"
+main = "worker.js"
+compatibility_date = "2023-10-18"
+
+# Cron Triggers - 定时执行签到
+# 取消注释以下行以启用定时任务
+# [triggers]
+# crons = ["0 0 * * *"]  # 每天 UTC 00:00 执行（北京时间 08:00）
+
+# 环境变量（使用 wrangler secret put <NAME> 设置，不要在这里填写真实值）
+[vars]
+# SESSION_TOKEN = ""
+# COOKIE = "__Secure-authjs.session-token=xxx; authjs.callback-url=https://echomelon.com"
+# CALLBACK_URL = "https://echomelon.com"
+# EXTRA_COOKIES = "cookie1=value1; cookie2=value2"
+# USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+# CHECKIN_PAYLOAD = "action=checkin"

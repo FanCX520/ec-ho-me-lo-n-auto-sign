@@ -1,0 +1,20 @@
+{
+  "name": "echomelon-checkin",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker for echomelon.com auto check-in",
+  "main": "worker.js",
+  "scripts": {
+    "start": "wrangler dev"
+  },
+  "keywords": [
+    "cloudflare",
+    "worker",
+    "echomelon",
+    "checkin"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.40.0"
+  }
+}
